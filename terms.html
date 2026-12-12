@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Trace — Terms of Use / Kullanım Koşulları</title>
+    <meta name="description" content="Official Terms of Use (EULA) for Memory Trace." />
+    <style>
+      :root {
+        --bg: #090c12;
+        --surface: #111621;
+        --border: rgba(255, 255, 255, 0.08);
+        --border-strong: rgba(234, 179, 84, 0.35);
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #eab354;
+        --accent-soft: rgba(234, 179, 84, 0.12);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        line-height: 1.7;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 32px 20px 72px;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 18px;
+        margin-bottom: 28px;
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        align-items: center;
+        font-size: 0.85rem;
+      }
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .nav-links a:hover, .nav-links a.current {
+        color: var(--accent);
+        font-weight: 600;
+      }
+      .lang-switch {
+        display: inline-flex;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 3px;
+        gap: 2px;
+      }
+      .lang-switch button {
+        background: transparent;
+        color: var(--muted);
+        border: 0;
+        padding: 6px 12px;
+        border-radius: 7px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .lang-switch button.active {
+        background: var(--accent);
+        color: #090c12;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 1.85rem;
+        letter-spacing: -0.02em;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-bottom: 28px;
+      }
+      section {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 20px 22px;
+        margin-bottom: 16px;
+      }
+      section h2 {
+        margin: 0 0 10px;
+        font-size: 1.08rem;
+        color: var(--accent);
+      }
+      section p, section li {
+        color: #d1d5db;
+        font-size: 0.93rem;
+        margin: 0 0 10px;
+      }
+      section p:last-child, section ul:last-child { margin-bottom: 0; }
+      ul { padding-left: 20px; margin: 6px 0 10px; }
+      a { color: var(--accent); }
+      .badge {
+        display: inline-block;
+        background: var(--accent-soft);
+        border: 1px solid var(--border-strong);
+        color: var(--accent);
+        font-size: 0.76rem;
+        font-weight: 600;
+        padding: 3px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+      [data-lang="en"] { display: none; }
+      html.en [data-lang="tr"] { display: none; }
+      html.en [data-lang="en"] { display: block; }
+      html.en span[data-lang="en"], html.en a[data-lang="en"] { display: inline; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <nav class="nav-links" aria-label="Legal Navigation">
+          <a href="./index.html">Memory Trace</a>
+          <a href="./privacy.html"><span data-lang="tr">Gizlilik Politikası</span><span data-lang="en">Privacy Policy</span></a>
+          <a href="./terms.html" class="current"><span data-lang="tr">Kullanım Koşulları</span><span data-lang="en">Terms of Use</span></a>
+          <a href="./support.html"><span data-lang="tr">Destek &amp; Veri Silme</span><span data-lang="en">Support &amp; Deletion</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+          <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+      </header>
+
+      <article data-lang="tr">
+        <div class="badge">Memory Trace · EULA</div>
+        <h1>Kullanım Koşulları</h1>
+        <div class="meta">Son güncelleme: 12 Aralık 2026</div>
+
+        <section>
+          <h2>1. Lisans ve Kabul</h2>
+          <p>Memory Trace uygulamasını indirerek veya oynayarak bu Kullanım Koşullarını kabul etmiş olursun. Sana yalnızca kişisel ve ticari olmayan eğlence amaçlı, devredilemez ve sınırlı bir kullanım lisansı verilir.</p>
+        </section>
+
+        <section>
+          <h2>2. Adil Oyun ve Liderlik Tablosu Kuralları</h2>
+          <p>Oyun verilerini değiştirmeye, otomatik çizim botları kullanmaya veya liderlik tablosu skorlarını manipüle etmeye çalışmak yasaktır. Uygunsuz veya saldırgan takma adlar ile hileli olduğu tespit edilen liderlik tablosu kayıtları önceden bildirim yapılmaksızın kaldırılabilir.</p>
+        </section>
+
+        <section>
+          <h2>3. Uygulama İçi Satın Almalar ve Sanal Ürünler</h2>
+          <ul>
+            <li><strong>Flaş Jetonları (Tüketilebilir):</strong> Oyun içi ipucu ve kozmetik açılımlarda kullanılan dijital ürünlerdir; nakde çevrilemez veya başka hesaplara aktarılamaz.</li>
+            <li><strong>Reklamsız Deneyim ve Temalar (Kalıcı):</strong> Tek seferlik satın alımlardır ve aynı Google Play / Apple Kimliği ile yeni bir cihazda <em>Satın Alımları Geri Yükle</em> seçeneğiyle geri alınabilir.</li>
+            <li><strong>Ödeme ve İadeler:</strong> Tüm ödemeler Google Play veya Apple App Store tarafından tahsil edilir. İade talepleri doğrudan ilgili mağazanın iade politikalarına tabidir.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Hizmet Değişiklikleri ve Güncellemeler</h2>
+          <p>Oyun deneyimini geliştirmek amacıyla bölüm dengeleri, Günlük İz meydan okumaları, Sonsuz Akış puanlaması veya ödül miktarları zaman içinde güncellenebilir.</p>
+        </section>
+
+        <section>
+          <h2>5. Sorumluluk Sınırı</h2>
+          <p>Memory Trace “olduğu gibi” (as-is) sunulur. Geçici internet kesintileri, cihaz arızaları veya üçüncü taraf mağaza hizmet kesintilerinden kaynaklanan dolaylı zararlardan geliştirici sorumlu tutulamaz.</p>
+        </section>
+
+        <section>
+          <h2>6. İletişim</h2>
+          <p>Kullanım koşulları, telif hakları veya satın almalarla ilgili soruların için: <a href="mailto:memorytracedestek@gmail.com">memorytracedestek@gmail.com</a></p>
+        </section>
+      </article>
+
+      <article data-lang="en">
+        <div class="badge">Memory Trace · EULA</div>
+        <h1>Terms of Use</h1>
+        <div class="meta">Last updated: December 12, 2026</div>
+
+        <section>
+          <h2>1. License &amp; Acceptance</h2>
+          <p>By downloading or playing Memory Trace, you agree to these Terms of Use. We grant you a limited, non-exclusive, non-transferable, revocable license to use the game strictly for personal, non-commercial entertainment.</p>
+        </section>
+
+        <section>
+          <h2>2. Fair Play &amp; Leaderboards</h2>
+          <p>You agree not to reverse engineer, tamper with game data, use automated bots, or submit falsified leaderboard scores. Offensive display names or manipulated entries may be removed without prior notice.</p>
+        </section>
+
+        <section>
+          <h2>3. In-App Purchases &amp; Virtual Items</h2>
+          <ul>
+            <li><strong>Flash Tokens (Consumable):</strong> Virtual items used inside the game; they hold no real-world monetary value and cannot be exchanged for cash or transferred between users.</li>
+            <li><strong>Ad-Free &amp; Premium Themes (Non-Consumable):</strong> Permanent unlocks tied to your Google Play or Apple Account, recoverable on new devices via <em>Restore Purchases</em>.</li>
+            <li><strong>Billing &amp; Refunds:</strong> All payments are processed by Google Play or Apple App Store. Refund requests are governed exclusively by Google Play or Apple refund policies.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Game Updates &amp; Modifications</h2>
+          <p>We may adjust level difficulty, scoring balance, Daily Trace challenges, Endless Rush tuning, or rewards over time to keep the gameplay fair and engaging.</p>
+        </section>
+
+        <section>
+          <h2>5. Disclaimer &amp; Limitation of Liability</h2>
+          <p>Memory Trace is provided “as is” without warranties of any kind. To the maximum extent permitted by law, the developer shall not be liable for indirect or incidental damages arising from device issues, network interruptions, or third-party store outages.</p>
+        </section>
+
+        <section>
+          <h2>6. Contact</h2>
+          <p>For questions regarding these Terms, contact <a href="mailto:memorytracedestek@gmail.com">memorytracedestek@gmail.com</a>.</p>
+        </section>
+      </article>
+    </div>
+
+    <script>
+      function setLang(lang) {
+        var isEn = lang === 'en';
+        document.documentElement.classList.toggle('en', isEn);
+        document.documentElement.lang = isEn ? 'en' : 'tr';
+        document.getElementById('btn-tr').classList.toggle('active', !isEn);
+        document.getElementById('btn-en').classList.toggle('active', isEn);
+        try { localStorage.setItem('mt_legal_lang', lang); } catch (e) {}
+      }
+      (function init() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        var saved = null;
+        try { saved = localStorage.getItem('mt_legal_lang'); } catch (e) {}
+        var preferred = q || saved || (navigator.language && navigator.language.toLowerCase().startsWith('tr') ? 'tr' : 'en');
+        setLang(preferred === 'en' ? 'en' : 'tr');
+      })();
+    </script>
+  </body>
+</html>

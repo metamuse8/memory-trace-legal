@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Trace — Support & Account Deletion / Destek ve Veri Silme</title>
+    <meta name="description" content="Official Support, FAQ, and Account & Data Deletion instructions for Memory Trace." />
+    <style>
+      :root {
+        --bg: #090c12;
+        --surface: #111621;
+        --border: rgba(255, 255, 255, 0.08);
+        --border-strong: rgba(234, 179, 84, 0.35);
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #eab354;
+        --accent-soft: rgba(234, 179, 84, 0.12);
+        --danger-soft: rgba(239, 68, 68, 0.12);
+        --danger-border: rgba(239, 68, 68, 0.35);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        line-height: 1.7;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 32px 20px 72px;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 18px;
+        margin-bottom: 28px;
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        align-items: center;
+        font-size: 0.85rem;
+      }
+      .nav-links a { color: var(--muted); text-decoration: none; }
+      .nav-links a:hover, .nav-links a.current { color: var(--accent); font-weight: 600; }
+      .lang-switch {
+        display: inline-flex;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 3px;
+        gap: 2px;
+      }
+      .lang-switch button {
+        background: transparent;
+        color: var(--muted);
+        border: 0;
+        padding: 6px 12px;
+        border-radius: 7px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .lang-switch button.active { background: var(--accent); color: #090c12; }
+      h1 { margin: 0 0 6px; font-size: 1.85rem; letter-spacing: -0.02em; }
+      .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 28px; }
+      section {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 20px 22px;
+        margin-bottom: 16px;
+      }
+      section.danger-card {
+        border-color: var(--danger-border);
+        background: linear-gradient(180deg, var(--danger-soft), var(--surface) 45%);
+      }
+      section h2 { margin: 0 0 10px; font-size: 1.08rem; color: var(--accent); }
+      section p, section li { color: #d1d5db; font-size: 0.93rem; margin: 0 0 10px; }
+      section p:last-child, section ol:last-child, section ul:last-child { margin-bottom: 0; }
+      ol, ul { padding-left: 20px; margin: 6px 0 10px; }
+      a { color: var(--accent); }
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid transparent;
+      }
+      .btn-primary {
+        background: var(--accent);
+        color: #090c12;
+      }
+      .btn-secondary {
+        background: #1a2232;
+        color: var(--text);
+        border-color: var(--border);
+      }
+      .copied-note {
+        font-size: 0.82rem;
+        color: var(--accent);
+        margin-top: 8px;
+        min-height: 1.2em;
+      }
+      .badge {
+        display: inline-block;
+        background: var(--accent-soft);
+        border: 1px solid var(--border-strong);
+        color: var(--accent);
+        font-size: 0.76rem;
+        font-weight: 600;
+        padding: 3px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+      [data-lang="en"] { display: none; }
+      html.en [data-lang="tr"] { display: none; }
+      html.en [data-lang="en"] { display: block; }
+      html.en span[data-lang="en"], html.en a[data-lang="en"] { display: inline; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <nav class="nav-links" aria-label="Legal Navigation">
+          <a href="./index.html">Memory Trace</a>
+          <a href="./privacy.html"><span data-lang="tr">Gizlilik Politikası</span><span data-lang="en">Privacy Policy</span></a>
+          <a href="./terms.html"><span data-lang="tr">Kullanım Koşulları</span><span data-lang="en">Terms of Use</span></a>
+          <a href="./support.html" class="current"><span data-lang="tr">Destek &amp; Veri Silme</span><span data-lang="en">Support &amp; Deletion</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+          <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+      </header>
+
+      <!-- TURKISH -->
+      <article data-lang="tr">
+        <div class="badge">Memory Trace · Resmi Destek &amp; Veri Silme</div>
+        <h1>Destek ve Hesap / Veri Silme</h1>
+        <div class="meta">Resmi Destek E-postası: memorytracedestek@gmail.com · Ortalama Yanıt: 24–48 Saat</div>
+
+        <section>
+          <h2>1. Bize Ulaş</h2>
+          <p>Hata bildirimi, satın alma desteği, geri bildirim veya gizlilik taleplerin için doğrudan e-posta gönderebilirsin. Hızlı çözüm için mesajına Ayarlar ekranında görünen <strong>Cihaz Kimliği</strong> kodunu (<code>MT-XXXX-XXXX</code>) eklemen yeterlidir.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:memorytracedestek@gmail.com?subject=Memory%20Trace%20Destek">E-posta Gönder</a>
+            <button type="button" class="btn btn-secondary" onclick="copyEmail('tr')">E-posta Adresini Kopyala</button>
+          </div>
+          <div id="copy-note-tr" class="copied-note" aria-live="polite"></div>
+        </section>
+
+        <section class="danger-card" id="delete-account-tr">
+          <h2>2. Hesabını ve Tüm Verilerini Kalıcı Olarak Silme</h2>
+          <p>Memory Trace’teki tüm yerel ve bulut verilerini dilediğin an kalıcı olarak silebilirsin:</p>
+          <ol>
+            <li><strong>Uygulama İçinden Anında Silme (Önerilen):</strong> Oyunu aç &gt; <strong>Ayarlar</strong> &gt; <strong>Hesap ve Veri Yönetimi</strong> &gt; <strong>Tüm Verilerimi ve Hesabımı Sil</strong> butonuna dokun ve onayla.</li>
+            <li><strong>Uygulama Yüklü Değilse E-posta ile Silme:</strong> Konusu <em>“Hesap ve Veri Silme Talebi”</em> olacak şekilde <a href="mailto:memorytracedestek@gmail.com?subject=Hesap%20ve%20Veri%20Silme%20Talebi">memorytracedestek@gmail.com</a> adresine Cihaz Kimliğini veya liderlik tablosundaki takma adını gönder. Talebin en geç 30 gün içinde kalıcı olarak işlenir.</li>
+          </ol>
+          <p><strong>Silinen Veriler:</strong> Anonim Firebase kimliğin, bulut ilerleme profilin (<code>users</code>), Küresel / Günlük İz / Sonsuz Akış liderlik tablosu kayıtların ve cihazındaki oyun kayıtları kalıcı olarak kaldırılır. (Mağaza ödeme makbuzları Google Play veya Apple tarafından yasal faturalandırma gereği saklanır.)</p>
+        </section>
+
+        <section>
+          <h2>3. Sık Sorulan Sorular</h2>
+          <ul>
+            <li><strong>Satın aldığım Reklamsız Deneyim veya tema yeni cihazımda görünmüyor:</strong> Aynı Google Play veya Apple hesabıyla giriş yaptıktan sonra <em>Ayarlar &gt; Satın Alımları Geri Yükle</em> butonuna dokun.</li>
+            <li><strong>Reklam ve analitik tercihlerimi değiştirebilir miyim?</strong> Evet, <em>Ayarlar &gt; Gizlilik ve Reklam Tercihleri</em> altından dilediğin zaman açıp kapatabilirsin.</li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- ENGLISH -->
+      <article data-lang="en">
+        <div class="badge">Memory Trace · Official Support &amp; Data Deletion</div>
+        <h1>Support &amp; Account / Data Deletion</h1>
+        <div class="meta">Official Support Email: memorytracedestek@gmail.com · Typical Response: 24–48 Hours</div>
+
+        <section>
+          <h2>1. Contact Support</h2>
+          <p>For bug reports, purchase help, feedback, or privacy inquiries, email our support team directly. Including your <strong>Device ID</strong> (shown in Settings as <code>MT-XXXX-XXXX</code>) helps us assist you faster.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:memorytracedestek@gmail.com?subject=Memory%20Trace%20Support">Send Email</a>
+            <button type="button" class="btn btn-secondary" onclick="copyEmail('en')">Copy Email Address</button>
+          </div>
+          <div id="copy-note-en" class="copied-note" aria-live="polite"></div>
+        </section>
+
+        <section class="danger-card" id="delete-account-en">
+          <h2>2. Permanently Delete Your Account &amp; Data</h2>
+          <p>You can permanently erase all local and cloud data associated with Memory Trace at any time:</p>
+          <ol>
+            <li><strong>Instant In-App Deletion (Recommended):</strong> Open Memory Trace &gt; <strong>Settings</strong> &gt; <strong>Account &amp; Data Deletion</strong> &gt; tap <strong>Delete All Data &amp; Account</strong> and confirm.</li>
+            <li><strong>Web / Email Deletion Request (If App Is Uninstalled):</strong> Email <a href="mailto:memorytracedestek@gmail.com?subject=Account%20and%20Data%20Deletion%20Request">memorytracedestek@gmail.com</a> with the subject <em>“Account and Data Deletion Request”</em> and include your Device ID or leaderboard nickname. Requests are completed within 30 days.</li>
+          </ol>
+          <p><strong>Data Permanently Deleted:</strong> Your anonymous Firebase Auth account, cloud progress document (<code>users</code>), Global / Daily Trace / Endless Rush leaderboard entries, and local device records. (Purchase receipts remain managed by Google Play or Apple for statutory billing compliance.)</p>
+        </section>
+
+        <section>
+          <h2>3. Frequently Asked Questions</h2>
+          <ul>
+            <li><strong>How do I restore my Ad-Free or theme purchase on a new device?</strong> Sign in with the same Google Play or Apple ID and tap <em>Settings &gt; Restore Purchases</em>.</li>
+            <li><strong>Can I change my ad or analytics preferences later?</strong> Yes — open <em>Settings &gt; Ad &amp; Privacy Preferences</em> anytime.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+
+    <script>
+      function copyEmail(lang) {
+        var email = 'memorytracedestek@gmail.com';
+        var note = document.getElementById(lang === 'en' ? 'copy-note-en' : 'copy-note-tr');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            note.textContent = lang === 'en' ? 'Copied: ' + email : 'Kopyalandı: ' + email;
+          }).catch(function () {
+            note.textContent = email;
+          });
+        } else {
+          note.textContent = email;
+        }
+      }
+      function setLang(lang) {
+        var isEn = lang === 'en';
+        document.documentElement.classList.toggle('en', isEn);
+        document.documentElement.lang = isEn ? 'en' : 'tr';
+        document.getElementById('btn-tr').classList.toggle('active', !isEn);
+        document.getElementById('btn-en').classList.toggle('active', isEn);
+        try { localStorage.setItem('mt_legal_lang', lang); } catch (e) {}
+      }
+      (function init() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        var saved = null;
+        try { saved = localStorage.getItem('mt_legal_lang'); } catch (e) {}
+        var preferred = q || saved || (navigator.language && navigator.language.toLowerCase().startsWith('tr') ? 'tr' : 'en');
+        setLang(preferred === 'en' ? 'en' : 'tr');
+      })();
+    </script>
+  </body>
+</html>
